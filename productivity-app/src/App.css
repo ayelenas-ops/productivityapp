@@ -1,0 +1,235 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-header {
+  background: linear-gradient(135deg, #ec4899, #a855f7);
+  color: white;
+  padding: 1.5rem 2rem 1rem;
+  text-align: center;
+  box-shadow: 0 4px 20px rgba(236, 72, 153, 0.3);
+}
+
+.app-header h1 {
+  font-size: 2rem;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+}
+
+.header-subtitle {
+  font-size: 0.9rem;
+  opacity: 0.85;
+  margin-top: 2px;
+  font-weight: 500;
+}
+
+.app-nav {
+  display: flex;
+  gap: 0;
+  background: white;
+  border-bottom: 2px solid #fce7f3;
+  overflow-x: auto;
+  box-shadow: 0 2px 10px rgba(236, 72, 153, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav-btn {
+  flex: 1;
+  min-width: 80px;
+  padding: 0.75rem 0.5rem;
+  border: none;
+  background: transparent;
+  color: #be185d;
+  font-size: 0.75rem;
+  font-weight: 600;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  transition: all 0.2s ease;
+  border-bottom: 3px solid transparent;
+  position: relative;
+}
+
+.nav-btn:hover {
+  background: #fdf2f8;
+  color: #db2777;
+}
+
+.nav-btn.active {
+  color: #ec4899;
+  border-bottom-color: #ec4899;
+  background: #fdf2f8;
+}
+
+.nav-emoji {
+  font-size: 1.25rem;
+}
+
+.nav-label {
+  font-size: 0.65rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.app-main {
+  flex: 1;
+  padding: 1.5rem;
+  max-width: 900px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.app-footer {
+  text-align: center;
+  padding: 1rem;
+  color: #be185d;
+  font-size: 0.8rem;
+  opacity: 0.7;
+}
+
+/* Shared card styles */
+.card {
+  background: white;
+  border-radius: 20px;
+  padding: 1.25rem 1.5rem;
+  box-shadow: 0 4px 20px rgba(236, 72, 153, 0.08);
+  border: 1.5px solid #fce7f3;
+  margin-bottom: 1rem;
+}
+
+.page-title {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #be185d;
+  margin-bottom: 1.25rem;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.input-row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 1rem;
+}
+
+.pink-input {
+  flex: 1;
+  padding: 0.6rem 1rem;
+  border: 1.5px solid #fbcfe8;
+  border-radius: 12px;
+  font-size: 0.9rem;
+  color: #831843;
+  background: #fdf2f8;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.pink-input:focus {
+  border-color: #f472b6;
+  background: white;
+}
+
+.pink-input::placeholder {
+  color: #f9a8d4;
+}
+
+.pink-btn {
+  padding: 0.6rem 1.25rem;
+  background: linear-gradient(135deg, #ec4899, #db2777);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  transition: all 0.2s;
+  white-space: nowrap;
+}
+
+.pink-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(236, 72, 153, 0.4);
+}
+
+.pink-btn:active {
+  transform: translateY(0);
+}
+
+.pink-btn-outline {
+  padding: 0.5rem 1rem;
+  background: transparent;
+  color: #ec4899;
+  border: 1.5px solid #f9a8d4;
+  border-radius: 10px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  transition: all 0.2s;
+}
+
+.pink-btn-outline:hover {
+  background: #fdf2f8;
+  border-color: #ec4899;
+}
+
+.delete-btn {
+  background: none;
+  border: none;
+  color: #fda4af;
+  font-size: 1rem;
+  padding: 4px 8px;
+  border-radius: 8px;
+  transition: all 0.2s;
+}
+
+.delete-btn:hover {
+  color: #f43f5e;
+  background: #ffe4e6;
+}
+
+.empty-state {
+  text-align: center;
+  color: #f9a8d4;
+  padding: 2rem;
+  font-size: 0.9rem;
+}
+
+.empty-state .empty-emoji {
+  font-size: 2.5rem;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.tag {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+.tag-pink {
+  background: #fce7f3;
+  color: #be185d;
+}
+
+.tag-purple {
+  background: #f3e8ff;
+  color: #7e22ce;
+}
+
+@media (max-width: 600px) {
+  .app-main {
+    padding: 1rem;
+  }
+  .app-header h1 {
+    font-size: 1.5rem;
+  }
+  .nav-label {
+    font-size: 0.55rem;
+  }
+}
